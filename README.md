@@ -1,3 +1,5 @@
+
+
 # GoVideo
 
 Fast open-source video streaming server written in Go
@@ -19,6 +21,11 @@ Subtitle files must have same name as media files.
 ### Run Web Server
 ```
 go run main.go run
+```
+
+### Sync Database
+```
+go run main.go sync
 ```
 
 ### Seed Database
@@ -80,4 +87,3 @@ Sensitive fields such as access and real path should not be visible.
 ## License
 
 MIT
-
